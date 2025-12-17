@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manual técnico de operaciones para la reparación de pavimentos asfálticos. Procedimientos SOP y resolución de problemas.">
+  <meta name="author" content="Tech Docs Team">
+  <title>Manual Técnico: Proceso de Reparación y FAQs — Documentación v2.4.0</title>
+  
+  <style>
+    /* Reset & Base */
+    :root {
+      --rtd-blue: #2980B9;
+      --rtd-dark-grey: #343131;
+      --rtd-light-grey: #fcfcfc;
+      --text-color: #404040;
+      --link-color: #2980B9;
+      --sidebar-bg: #343131;
+      --sidebar-text: #d9d9d9;
+    }
+
+    body {
+      font-family: 'Lato', 'proxima-nova', 'Helvetica Neue', Arial, sans-serif;
+      color: var(--text-color);
+      background: var(--rtd-light-grey);
+      margin: 0;
+      padding: 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Layout */
+    .wy-grid-for-nav {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+    }
+
+    /* Sidebar */
+    .wy-nav-side {
+      width: 300px;
+      background: var(--sidebar-bg);
+      color: var(--sidebar-text);
+      min-height: 100vh;
+      overflow-y: auto;
+      display: none; /* Mobile hidden by default */
+      flex-shrink: 0;
+    }
+
+    .wy-side-nav-search {
+      background-color: #2980B9;
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .wy-side-nav-search input {
+      border-radius: 50px;
+      border: 0;
+      padding: 6px 12px;
+      width: 80%;
+      margin-top: 10px;
+    }
+
+    .wy-menu-vertical {
+      padding: 20px;
+    }
+
+    .wy-menu-vertical ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .wy-menu-vertical li {
+      margin-bottom: 0.5em;
+    }
+
+    .wy-menu-vertical a {
+      color: #d9d9d9;
+      text-decoration: none;
+      display: block;
+      padding: 0.4em 0;
+    }
+
+    .wy-menu-vertical a:hover {
+      background-color: #4e4a4a;
+      color: #fff;
+      padding-left: 5px;
+      transition: all 0.2s;
+    }
+
+    .wy-menu-vertical .current {
+      background-color: #404040;
+      color: #fff;
+      padding-left: 10px;
+      border-left: 4px solid #2980B9;
+    }
+
+    /* Content */
+    .wy-nav-content-wrap {
+      flex-grow: 1;
+      background: #fcfcfc;
+      margin-left: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wy-nav-content {
+      padding: 2em 3em;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Typography */
+    h1 { font-size: 200%; border-bottom: 1px solid #e1e4e5; padding-bottom: 10px; margin-bottom: 20px; }
+    h2 { font-size: 150%; margin-top: 30px; border-bottom: 1px solid #e1e4e5; padding-bottom: 5px; }
+    h3 { font-size: 120%; margin-top: 25px; font-weight: 700; }
+    
+    a { color: var(--link-color); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Components */
+    .admonition {
+      margin-bottom: 24px;
+      padding: 12px;
+      line-height: 24px;
+      border-left: 3px solid;
+      background: #e7f2fa;
+    }
+    
+    .admonition.note { border-color: #6ab0de; }
+    .admonition.warning { background: #ffedcc; border-color: #f0b37e; }
+    
+    .admonition-title {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      font-size: 0.85em;
+    }
+
+    code {
+      background: #fff;
+      border: 1px solid #e1e4e5;
+      padding: 2px 5px;
+      color: #E74C3C;
+      font-family: monospace;
+      font-size: 90%;
+    }
+
+    pre {
+      background: #404040;
+      color: #fcfcfc;
+      padding: 15px;
+      overflow-x: auto;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    /* Footer NAP */
+    footer {
+      margin-top: 50px;
+      border-top: 1px solid #e1e4e5;
+      padding-top: 20px;
+      font-size: 90%;
+      color: #888;
+    }
+
+    .rst-footer-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .nap-block {
+      background: #edf0f2;
+      padding: 15px;
+      border-radius: 4px;
+      margin-top: 20px;
+      font-family: monospace;
+      color: #333;
+    }
+
+    @media (min-width: 768px) {
+      .wy-nav-side { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wy-grid-for-nav">
+  
+  <nav class="wy-nav-side">
+    <div class="wy-side-nav-search">
+      <div style="font-weight:bold; font-size:1.2em; margin-bottom:10px;">DOCS TÉCNICOS</div>
+      <input type="text" placeholder="Buscar documentos...">
+    </div>
+    <div class="wy-menu-vertical">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#" class="current">Guía de Reparación</a></li>
+        <li><a href="#">Fichas de Seguridad (MSDS)</a></li>
+        <li><a href="#">Certificaciones ISO</a></li>
+        <li><a href="#">Glosario de Términos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="wy-nav-content-wrap">
+    <div class="wy-nav-content">
+      
+      <div role="navigation" aria-label="breadcrumbs navigation">
+        <ul style="list-style:none; padding:0; font-size:0.9em; color:#888;">
+          <li>Docs &raquo; Mantenimiento Vial &raquo; <strong>Manual de Reparación</strong></li>
+        </ul>
+        <hr style="border:0; border-top:1px solid #e1e4e5; margin:20px 0;">
+      </div>
+
+      <div role="main">
+        
+        <section id="manual-tecnico">
+          <h1>Manual Técnico: Reparación de Pavimentos</h1>
+          <p>Este documento describe el procedimiento operativo estándar (SOP) para la aplicación de aglomerado asfáltico en frío de alto rendimiento en entornos industriales y urbanos.</p>
+          
+          <div class="admonition note">
+            <span class="admonition-title">Nota</span>
+            Este procedimiento es aplicable para reparaciones de baches de hasta 2m² y profundidades de 10cm. Para áreas mayores, consulte el <em>Manual de Pavimentación Mecanizada</em>.
+          </div>
+
+          <section id="requisitos">
+            <h2>1. Requisitos Previos</h2>
+            <ul>
+              <li><strong>EPP Obligatorio:</strong> Chaleco reflectante, guantes de seguridad, calzado S3.</li>
+              <li><strong>Herramientas:</strong> Cepillo, pala cuadrada, pisón manual o bandeja vibrante.</li>
+              <li><strong>Material:</strong> Asfalto en frío reactivo.</li>
+            </ul>
+          </section>
+
+          <section id="proceso-paso-a-paso">
+            <h2>2. Proceso Paso a Paso</h2>
+            
+            <h3>Paso 1: Delimitación y Corte</h3>
+            <p>No repare sobre bordes redondeados. Utilice una cortadora para crear bordes verticales (cajeado). Esto evita el desplazamiento lateral del material.</p>
+            
+            <h3>Paso 2: Limpieza Exhaustiva</h3>
+            <p>La causa #1 de fallo es el polvo. Barra enérgicamente o use aire comprimido para eliminar partículas finas y agua estancada.</p>
+            <div class="admonition warning">
+              <span class="admonition-title">Advertencia</span>
+              No aplicar sobre superficies con aceite o combustible sin antes desengrasar la zona.
+            </div>
+
+            <h3>Paso 3: Vertido y Extendido</h3>
+            <p>Vierta el material directamente del envase. Extiéndalo con un rastrillo o pala dejando un sobre-espesor de 2-3 cm sobre el nivel del suelo para compensar la compactación.</p>
+
+            <h3>Paso 4: Compactación</h3>
+            <p>Compacte desde los bordes hacia el centro. La energía de compactación activa los polímeros del aglomerado.</p>
+          </section>
+
+          <section id="faqs">
+            <h2>3. Preguntas Frecuentes (FAQs)</h2>
+            
+            <dl>
+              <dt><strong>Q: ¿Cuánto tiempo debo esperar para abrir al tráfico?</strong></dt>
+              <dd>A: Inmediatamente. Nuestros materiales están formulados para curado por compactación, no por evaporación.</dd>
+              
+              <dt><strong>Q: ¿Puedo aplicar el producto con lluvia?</strong></dt>
+              <dd>A: Sí, siempre que se elimine el agua estancada (charcos) del bache antes de verter el material. El producto contiene aditivos anti-stripping.</dd>
+
+              <dt><strong>Q: ¿Qué vida útil tiene el material almacenado?</strong></dt>
+              <dd>A: En envases cerrados, hasta 24 meses. Una vez abierto, consumir preferentemente en 30 días.</dd>
+            </dl>
+          </section>
+
+          <section id="referencias">
+            <h2>4. Referencias y Suministros</h2>
+            <p>Para obtener las especificaciones técnicas completas (TDS) o reponer stock de material certificado, consulte el portal de ingeniería de <a href="https://fixer.es/">Fixer</a>.</p>
+          </section>
+        
+        </section>
+
+      </div>
+
+      <footer>
+        <div class="rst-footer-buttons">
+          <span style="color:#2980B9">&laquo; Anterior: Evaluación de Riesgos</span>
+          <span style="color:#2980B9">Siguiente: Mantenimiento Preventivo &raquo;</span>
+        </div>
+        
+        <hr>
+        
+        <div role="contentinfo">
+          <p>&copy; 2024 Engineering Dept. Built with Sphinx theme.</p>
+          
+          <div class="nap-block">
+            <strong>CONTACTO TÉCNICO Y SOPORTE</strong><br>
+            -------------------------------------------------<br>
+            Empresa:  Asfalto en Frío, S.L. - FIXER<br>
+            Dirección: Ctra. Navalón, 8, 46640 Mogente/Moixent (Valencia)<br>
+            Teléfono:  962 97 66 30<br>
+            -------------------------------------------------
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </section>
+</div>
+ 
+</body>
+</html>
